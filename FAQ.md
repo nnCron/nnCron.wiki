@@ -79,7 +79,7 @@ There are several ways to solve this problem:
 * to start nnCron not as a system service but as a regular application (see the description of command line key '-ns') 
 
 ### 11. Some applications (Miranda, for example) are leaving their's icon in system tray when closed from nnCron. How can I get rid of this icon?
-There is a special word to 'refresh' system tray and to remove all the lost icons: TRAY-REFRESH (available since nnCron 1.89b6). There is an example of removing Miranda's icon from the tray immediately after killing its process: 
+There is a special word to 'refresh' system tray and to remove all the lost icons: **TRAY-REFRESH** (available since nnCron 1.89b6). There is an example of removing Miranda's icon from the tray immediately after killing its process: 
 
     #( test_miranda
     NoActive
