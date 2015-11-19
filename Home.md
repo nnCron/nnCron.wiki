@@ -1,17 +1,15 @@
 # nnCron wiki Index / [English](#en) / [Russian](#ru)
 
-<a name="en">
-## Index 
-</a>
+<h2><a href="#en"class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
+Index
+</h2>
 
 * [nnCron FAQ](https://github.com/nnCron/nnCron/wiki/FAQ)
 
 ---
 
-<a name="ru">
-## Содержание
-</a>
+<h2><a href="#ru"class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
+Содержание
+</h2>
 
 * [Часто Задаваемые Вопросы](https://github.com/nnCron/nnCron/wiki/Часто-Задаваемые-Вопросы)
-
-
