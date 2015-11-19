@@ -62,7 +62,7 @@ Follow these steps if you have identified a bug in nnCron:
 * RegisterHotKey ERROR # 1409: \<task_name\>
     - the system can't register a hotkey: most likely non-ASCII symbols were used when defining hotkey.
 * \<name\> isn't unique
-    - identical name was given to several variables (constants, arrays, Forth words etc.). In general, this results in nonoperable code.
+    - identical name was given to several variables (tasks, constants, arrays, Forth words etc.). In general, this results in nonoperable code.
 
 ### 8. There are numerical error codes in log file, 'nncron.out' and Forth console. Is it possible to display them in verbose mode?
 You can display error codes in console window in verbose form by downloading http://www.nncron.ru/download/spf_err.rar (~24k) and extracting the file 'spf.err' to a nnCron home directory. You can find the meaning of a numerical error in log file and 'nncron.out' by searching 'spf.err' (look them up by error number).
