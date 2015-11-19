@@ -1,6 +1,6 @@
 # nnCron wiki Index / [English](#en) / [Russian](#ru)
 
-<h2><a name="en" class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
+<h2><a name="en" href="#en" class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
 Index
 </h2>
 
@@ -8,7 +8,7 @@ Index
 
 ---
 
-<h2><a name="ru" class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
+<h2><a name="ru" href="#ru" class="anchor" aria-hidden="true"><span class="octicon octicon-link"></span></a>
 Содержание
 </h2>
 
