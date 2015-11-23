@@ -21,7 +21,15 @@
 <a name="1">
 ### 1. How to run nnCron in Windows Vista, 7, 8, 10?
 </a>
-Run as application, not as service. In this Windows version services runs in separate session and can't work with user session. nnCron can work as service in this windows versions, but some functions will not work or will work not as you expected. 
+Run as application, not as service. This option can be selected in nnCron installer. In this Windows version services runs in separate session and can't work with user session. nnCron can work as service in this windows versions, but some functions will not work or will work not as you expected.
+
+Example:
+
+    nncron.exe -ns
+
+With home directory:
+
+    nncron.exe -ns -dir D:\nncron
 
 <a name="2">
 ### 2. I like nnCron (nnCron LITE, nnBackup) very much. How can I help the developers?
